@@ -2,7 +2,7 @@
 
 Data & AI Hackathon · Ministry of Youth and Sports × University of Baghdad, College of AI
 
-**Team:** _<team name>_ · **Members:** _<names>_ · **Live demo:** _<Streamlit link>_
+**Team:** _Bizarre_ · **Members:** _Zaid Sameer Hasson, Husseion Yassir Kadhum, Haider Hamed Alwan_ · **Live demo:** _<Streamlit link>_
 
 ## Goal
 Detect fraudulent payment transactions (`Is_Fraud = 1`) among mostly normal ones (~15 % fraud) while keeping false alarms low.
